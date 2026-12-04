@@ -6,12 +6,12 @@
 
 <p align="center">
   <a href="https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk">
-    <img src="https://img.shields.io/badge/Download-ATune%20v4.3%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Download-ATune%20v4.4%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.3-blue.svg" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v4.4-blue.svg" alt="Version" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg" alt="Platform" />
   <img src="https://img.shields.io/badge/Status-Stable%20Release-success.svg" alt="Status" />
   <img src="https://img.shields.io/badge/License-Free-purple.svg" alt="License" />
@@ -20,6 +20,12 @@
 ---
 
 ## ✨ Features & Highlights
+
+- 📶 **Auto Quality Selector & Buffer-Free Low-Speed Engine (v4.4)**:
+  - 🎛️ **Unified "Auto" Mode for Streaming & Downloads**: Both **Streaming Quality** and **Download Quality** now support **Auto** (`Auto`, `Low`, `Medium`, `Max`), dynamically adapting to real connection speed (`~48 kbps` on 2G/throttled data up to `160–256 kbps` on fast Wi-Fi/5G).
+  - 🚀 **Real-Time Throughput Sensing & Stall Watchdog**: Measures actual download speed via ExoPlayer `DefaultBandwidthMeter` and OkHttp chunk telemetry, automatically stepping down mid-song to ultra-light `~48 kbps` at your exact timestamp if a slow network stalls >4.5 seconds.
+  - ⚡ **Range-Chunked Pooled Streaming & Resumable Downloads**: Replaced single-socket progressive fetches with HTTP/2 keep-alive connection pooling, bounded 192–512 KB range chunks, buffer-gated next-track prefetching, and single-stream byte-offset-resumable downloads on slow connections.
+  - 🎯 **Fixed Quality & Container Filters**: Fixed `Medium` (`128 kbps` accuracy), `Low` / `UltraLow` bitrate caps, quality-isolated stream caches, and `.m4a` (`audio/mp4`) download container integrity.
 
 - 💖 **Restored "Made For You" Personalized Mixes (v4.3)**:
   - 🏠 **Top Shelf on Home Screen**: "Made For You" is prominently restored as the #1 hero shelf directly below the time-of-day greeting header, giving immediate one-tap access to your custom personalized mix as soon as you open the app.
@@ -224,7 +230,7 @@
 
 1. **Download the APK**:
    - Click the button above or [**Direct Download ATune-latest.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk) (always gets the latest release).
-   - Alternatively, download [**ATune-v4.3.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.3/ATune-v4.3.apk).
+   - Alternatively, download [**ATune-v4.4.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.4/ATune-v4.4.apk).
    - Or head over to the [**Releases Tab**](https://github.com/TusharTyagi-63/ATune-App/releases) to view all versions and changelogs.
 
 2. **Allow Installation from Unknown Sources**:
@@ -242,9 +248,9 @@
 |---|---|
 | **App Name** | ATune |
 | **Package** | com.example.atune |
-| **Version** | 4.3 |
-| **APK File** | ATune-v4.3.apk / ATune-latest.apk |
-| **File Size** | ~4.80 MB |
+| **Version** | 4.4 |
+| **APK File** | ATune-v4.4.apk / ATune-latest.apk |
+| **File Size** | ~4.82 MB |
 | **Minimum OS** | Android 8.0 (API level 26) or higher |
 | **Architecture** | Universal (ARM64, ARMv7, x86_64) |
 
