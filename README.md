@@ -6,12 +6,12 @@
 
 <p align="center">
   <a href="https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk">
-    <img src="https://img.shields.io/badge/Download-ATune%20v4.4%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Download-ATune%20v4.5%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.4-blue.svg" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v4.5-blue.svg" alt="Version" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg" alt="Platform" />
   <img src="https://img.shields.io/badge/Status-Stable%20Release-success.svg" alt="Status" />
   <img src="https://img.shields.io/badge/License-Free-purple.svg" alt="License" />
@@ -20,6 +20,12 @@
 ---
 
 ## ✨ Features & Highlights
+
+- 🎨 **Flagship UI/UX Overhaul & Adaptive DASH Continuity Engine (v4.5)**:
+  - ✨ **Unified Theme & Light-Mode Legibility**: Luminance-computed `onPrimary` contrast across all 16 themes, full `MaterialTheme.colorScheme` adoption across Home, Navigation, MiniPlayer, Library, and Full Player, and 180 ms smooth screen crossfades.
+  - 🎧 **Upgraded Full Player & Mini-Player**: De-cramped top bar with overflow menu, swipeable album artwork with haptics, interactive `4.dp` scrubber with buffered-ahead track + draggable thumb + tabular timestamps, buffering indicator rings, and static 2dp hairline progress bar on Mini-Player.
+  - 🏠 **Faster Home Discovery**: Added **Jump Back In** 2-column quick-resume grid, subtle Play/Shuffle header controls on genre shelves, `Offline` / `Data Saver` status indicator, and fixed tab/back navigation.
+  - 📡 **Adaptive MPEG-DASH Audio & Zero-Waste Caching**: Guarded multi-bitrate MPEG-DASH audio (`Auto`), `DynamicAdaptiveLoadControl` scaling (`600ms–1600ms`), single-fetch all-quality caching, `N+1`/`N+2` dual lookahead, and low-bandwidth artwork downscaling.
 
 - 📶 **Auto Quality Selector & Buffer-Free Low-Speed Engine (v4.4)**:
   - 🎛️ **Unified "Auto" Mode for Streaming & Downloads**: Both **Streaming Quality** and **Download Quality** now support **Auto** (`Auto`, `Low`, `Medium`, `Max`), dynamically adapting to real connection speed (`~48 kbps` on 2G/throttled data up to `160–256 kbps` on fast Wi-Fi/5G).
@@ -230,7 +236,7 @@
 
 1. **Download the APK**:
    - Click the button above or [**Direct Download ATune-latest.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk) (always gets the latest release).
-   - Alternatively, download [**ATune-v4.4.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.4/ATune-v4.4.apk).
+   - Alternatively, download [**ATune-v4.5.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.5/ATune-v4.5.apk).
    - Or head over to the [**Releases Tab**](https://github.com/TusharTyagi-63/ATune-App/releases) to view all versions and changelogs.
 
 2. **Allow Installation from Unknown Sources**:
@@ -248,9 +254,9 @@
 |---|---|
 | **App Name** | ATune |
 | **Package** | com.example.atune |
-| **Version** | 4.4 |
-| **APK File** | ATune-v4.4.apk / ATune-latest.apk |
-| **File Size** | ~4.82 MB |
+| **Version** | 4.5 |
+| **APK File** | ATune-v4.5.apk / ATune-latest.apk |
+| **File Size** | ~4.92 MB |
 | **Minimum OS** | Android 8.0 (API level 26) or higher |
 | **Architecture** | Universal (ARM64, ARMv7, x86_64) |
 
