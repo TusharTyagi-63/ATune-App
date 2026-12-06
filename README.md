@@ -6,12 +6,12 @@
 
 <p align="center">
   <a href="https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk">
-    <img src="https://img.shields.io/badge/Download-ATune%20v4.5%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Download-ATune%20v4.6%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.5-blue.svg" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v4.6-blue.svg" alt="Version" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg" alt="Platform" />
   <img src="https://img.shields.io/badge/Status-Stable%20Release-success.svg" alt="Status" />
   <img src="https://img.shields.io/badge/License-Free-purple.svg" alt="License" />
@@ -20,6 +20,12 @@
 ---
 
 ## ✨ Features & Highlights
+
+- 🚀 **Queue Controls Everywhere, Expanded Lyrics, Widget Polish & On-Device Recap (v4.6)**:
+  - 🎶 **Play Next & Add to Queue Everywhere**: Long-press any Home card or tap the overflow menu (`⋮`) across Playlists, Search, Categories, Made For You, and History to insert tracks directly next in queue or append to your session queue.
+  - 📝 **Expanded Full-Screen Lyrics & Shareable Quote Cards**: Expand synced lyrics to full-screen mode and share song/lyric cards directly via Android Sharesheet, alongside smooth vertical swipe-down-to-collapse on the Full Player.
+  - 📊 **On-Device Listening Recap & Selective Cache Cleanup**: View your private on-device **Your Listening Recap** (unique tracks, catalog minutes, and top artists) in `Most Played`, and selectively clear artwork caches or failed download entries from Settings.
+  - 🧩 **Day/Night Home Widget & Edge-to-Edge Polish**: Adaptive Day/Night launcher widget theming with rounded artwork corners, Light/Dark theme consistency on Settings & Playlist Detail screens, clean modular helpers, and 90/90 passing unit tests.
 
 - 🎨 **Flagship UI/UX Overhaul & Adaptive DASH Continuity Engine (v4.5)**:
   - ✨ **Unified Theme & Light-Mode Legibility**: Luminance-computed `onPrimary` contrast across all 16 themes, full `MaterialTheme.colorScheme` adoption across Home, Navigation, MiniPlayer, Library, and Full Player, and 180 ms smooth screen crossfades.
@@ -236,7 +242,7 @@
 
 1. **Download the APK**:
    - Click the button above or [**Direct Download ATune-latest.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk) (always gets the latest release).
-   - Alternatively, download [**ATune-v4.5.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.5/ATune-v4.5.apk).
+   - Alternatively, download [**ATune-v4.6.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.6/ATune-v4.6.apk).
    - Or head over to the [**Releases Tab**](https://github.com/TusharTyagi-63/ATune-App/releases) to view all versions and changelogs.
 
 2. **Allow Installation from Unknown Sources**:
@@ -254,9 +260,9 @@
 |---|---|
 | **App Name** | ATune |
 | **Package** | com.example.atune |
-| **Version** | 4.5 |
-| **APK File** | ATune-v4.5.apk / ATune-latest.apk |
-| **File Size** | ~4.92 MB |
+| **Version** | 4.6 |
+| **APK File** | ATune-v4.6.apk / ATune-latest.apk |
+| **File Size** | ~4.94 MB |
 | **Minimum OS** | Android 8.0 (API level 26) or higher |
 | **Architecture** | Universal (ARM64, ARMv7, x86_64) |
 
