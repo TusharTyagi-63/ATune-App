@@ -6,12 +6,12 @@
 
 <p align="center">
   <a href="https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk">
-    <img src="https://img.shields.io/badge/Download-ATune%20v4.6%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Download-ATune%20v4.7%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.6-blue.svg" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v4.7-blue.svg" alt="Version" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg" alt="Platform" />
   <img src="https://img.shields.io/badge/Status-Stable%20Release-success.svg" alt="Status" />
   <img src="https://img.shields.io/badge/License-Free-purple.svg" alt="License" />
@@ -20,6 +20,11 @@
 ---
 
 ## ✨ Features & Highlights
+
+- 🌟 **Zero-Duplicate Playlists, Smarter Made For You & Dynamic Time-Updating Home (v4.7)**:
+  - 🧹 **Canonical & Fuzzy Playlist Deduplication (`TrackDeduplicator`)**: Prevents duplicate songs across manual playlist adds, imports, AI playlists, Spotify/YouTube syncs, **Jump Back In**, and Home shelves, plus a **"Remove Duplicates"** cleaner inside Playlist Detail.
+  - 🎧 **Smarter Made For You**: Combines YouTube Related Radio Mix discovery (`fetchRadioSongs`), affinity-peer scoring, impression fatigue decay (so unclicked tracks rotate out), time-of-day mood alignment, partial-listen telemetry, and 4-slot artist spacing.
+  - 🔄 **Dynamic Time-Updating Home Playlists**: Rotates chart playlists + fresh seasonal search queries every refresh window, runs foreground `ON_START` & 6-hour unmetered Wi-Fi `WorkManager` pre-refreshes, deduplicates across shelves, and displays relative mix update freshness (`101/101` unit tests passing).
 
 - 🚀 **Queue Controls Everywhere, Expanded Lyrics, Widget Polish & On-Device Recap (v4.6)**:
   - 🎶 **Play Next & Add to Queue Everywhere**: Long-press any Home card or tap the overflow menu (`⋮`) across Playlists, Search, Categories, Made For You, and History to insert tracks directly next in queue or append to your session queue.
@@ -242,7 +247,7 @@
 
 1. **Download the APK**:
    - Click the button above or [**Direct Download ATune-latest.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk) (always gets the latest release).
-   - Alternatively, download [**ATune-v4.6.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.6/ATune-v4.6.apk).
+   - Alternatively, download [**ATune-v4.7.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.7/ATune-v4.7.apk).
    - Or head over to the [**Releases Tab**](https://github.com/TusharTyagi-63/ATune-App/releases) to view all versions and changelogs.
 
 2. **Allow Installation from Unknown Sources**:
@@ -260,9 +265,9 @@
 |---|---|
 | **App Name** | ATune |
 | **Package** | com.example.atune |
-| **Version** | 4.6 |
-| **APK File** | ATune-v4.6.apk / ATune-latest.apk |
-| **File Size** | ~4.94 MB |
+| **Version** | 4.7 |
+| **APK File** | ATune-v4.7.apk / ATune-latest.apk |
+| **File Size** | ~4.97 MB |
 | **Minimum OS** | Android 8.0 (API level 26) or higher |
 | **Architecture** | Universal (ARM64, ARMv7, x86_64) |
 
