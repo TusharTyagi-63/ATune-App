@@ -6,12 +6,12 @@
 
 <p align="center">
   <a href="https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk">
-    <img src="https://img.shields.io/badge/Download-ATune%20v4.7%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Download-ATune%20v4.8%20APK-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v4.7-blue.svg" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v4.8-blue.svg" alt="Version" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-green.svg" alt="Platform" />
   <img src="https://img.shields.io/badge/Status-Stable%20Release-success.svg" alt="Status" />
   <img src="https://img.shields.io/badge/License-Free-purple.svg" alt="License" />
@@ -20,6 +20,12 @@
 ---
 
 ## ✨ Features & Highlights
+
+- ⚡ **Cleaner Home & Search, Settings Sync Fixes & Faster Low-Speed Auto Streaming (v4.8)**:
+  - 🏠 **Focused Home Screen & One-Tap Search Made For You**: Removed **Jump Back In** and **Made For You** from Home, removed the **"See All"** button in Search Explore, and made the entire **MADE FOR YOU** heading row clickable.
+  - ⏱️ **Controlled Made For You Refresh Policy**: Stopped constant mid-session rebuilds on every song play/change/search; **Made For You** now refreshes only on manual pull-to-refresh or cold app launch when >= 4 hours stale.
+  - ⚙️ **Unified Settings Sync & Real Storage Telemetry**: Fixed **Skip Silence** persistence across restarts, synced **Offline Mode** / **Data Saver** with background refresh workers, aligned **Voice Control** defaults, added live streaming cache limit pruning, real **Device Storage Allocation** sizes, cleaner non-overlapping cache buttons, and settings export/restore inside JSON backups.
+  - 📶 **Dynamic Low-Speed Auto Streaming**: Conservative cold-start bitrate estimation, progressive `64 KB` initial chunks with live mid-chunk throughput sampling (~2s), fixed partial high-bitrate disk cache reuse on slow links, dynamic `TrackSelector` bitrate caps, strict `Low`/`Medium`/`Max` locking, and instant active-song switching (`105/105` unit tests passing).
 
 - 🌟 **Zero-Duplicate Playlists, Smarter Made For You & Dynamic Time-Updating Home (v4.7)**:
   - 🧹 **Canonical & Fuzzy Playlist Deduplication (`TrackDeduplicator`)**: Prevents duplicate songs across manual playlist adds, imports, AI playlists, Spotify/YouTube syncs, **Jump Back In**, and Home shelves, plus a **"Remove Duplicates"** cleaner inside Playlist Detail.
@@ -247,7 +253,7 @@
 
 1. **Download the APK**:
    - Click the button above or [**Direct Download ATune-latest.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/latest/download/ATune-latest.apk) (always gets the latest release).
-   - Alternatively, download [**ATune-v4.7.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.7/ATune-v4.7.apk).
+   - Alternatively, download [**ATune-v4.8.apk**](https://github.com/TusharTyagi-63/ATune-App/releases/download/v4.8/ATune-v4.8.apk).
    - Or head over to the [**Releases Tab**](https://github.com/TusharTyagi-63/ATune-App/releases) to view all versions and changelogs.
 
 2. **Allow Installation from Unknown Sources**:
@@ -265,8 +271,8 @@
 |---|---|
 | **App Name** | ATune |
 | **Package** | com.example.atune |
-| **Version** | 4.7 |
-| **APK File** | ATune-v4.7.apk / ATune-latest.apk |
+| **Version** | 4.8 |
+| **APK File** | ATune-v4.8.apk / ATune-latest.apk |
 | **File Size** | ~4.97 MB |
 | **Minimum OS** | Android 8.0 (API level 26) or higher |
 | **Architecture** | Universal (ARM64, ARMv7, x86_64) |
